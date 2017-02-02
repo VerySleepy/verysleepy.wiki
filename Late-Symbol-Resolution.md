@@ -13,3 +13,5 @@ The workflow to use late symbol resolution is as follows:
   - In Very Sleepy's options, the developer configures the symbol search paths to include the path containing debug information for the profiled program
   - The developer loads the `.sleepy` file received from the user
   - In the profiling results window, the developer selects the **File** &rarr; **Load symbols from minidump**. Very Sleepy will load the minidump file contained in the `.sleepy` file, and use it to initiate a post-mortem debugging session to look up symbol information.
+
+Note: minidumps of 32-bit processes saved by 64-bit processes will most likely not be saved correctly. Therefore, to profile a 32-bit program, always use the 32-bit version of Very Sleepy on the user's computer.
