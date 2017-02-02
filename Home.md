@@ -18,7 +18,7 @@ Very Sleepy is a polling CPU profiler. To clarify:
 
 ## Basic usage
 
-After starting Very Sleepy, you can choose to whether profile an existing process by selecting it from the list, or by starting and profiling a new process, by opening the **File** &rarr; **Launch...** menu entry.
+After starting Very Sleepy, you can choose whether to profile an existing process (by selecting it from the list), or start and profile a new process (using the **File** &rarr; **Launch...** menu entry).
 
 Once profiling is finished (whether due to the process exiting, the indicated time limit being exceeded, or the user clicking the **Stop** button), Very Sleepy will display the results. See the [[User Interface]] page for detailed information about the results window.
 
