@@ -1,3 +1,11 @@
+## Main Window
+
+The main window allows selecting a process and threads to profile.
+
+If no threads are selected, Very Sleepy will profile all threads, and attach to the process as a debugger to profile new threads as they are created. To prevent this (e.g. if you wish to attach another debugger during profiling), simply select all threads.
+
+To create a new process and begin profiling it immediately, select **File** &rarr; **New** from the main menu.
+
 ## Results Window
 
 The results window is partitioned as follows:
