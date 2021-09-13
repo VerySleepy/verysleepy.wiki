@@ -6,7 +6,7 @@ For general information about Very Sleepy, see below. For other topics, see the 
 
 ## Description
 
-Very Sleepy is a polling CPU profiler. To clarify:
+Very Sleepy is a sampling CPU profiler. To clarify:
 
 1. Very Sleepy profiles CPU usage, i.e. it tries to find which parts of a program spend the most CPU time executing.
 
@@ -14,7 +14,7 @@ Very Sleepy is a polling CPU profiler. To clarify:
 
    a. Instrumenting profilers work by modifying the program before it is executed. This can be done at the source level, or after compilation (e.g. Valgrind). The advantages of instrumenting profilers is that they can gather exact information on how many times any function was called, or which functions call which functions exactly.
 
-   b. Polling profilers work by periodically inspecting the profiled program's state. This is usually done by attaching to the program as a debugger would, and periodically recording each thread's stack traces. The advantages of polling profilers is that they do not require modifying the program code before it is executed, and the results better statistically reflect which portions the program spends time in (due to not adding inconsistent overhead to small functions). Very Sleepy is a polling profiler.
+   b. Sampling profilers work by periodically inspecting the profiled program's state. This is usually done by attaching to the program as a debugger would, and periodically recording each thread's stack traces. The advantages of sampling profilers is that they do not require modifying the program code before it is executed, and the results better statistically reflect which portions the program spends time in (due to not adding inconsistent overhead to small functions). Very Sleepy is a sampling profiler.
 
 ## Basic usage
 
